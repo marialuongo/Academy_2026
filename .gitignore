@@ -1,0 +1,20 @@
+.venv/
+venv/
+__pycache__/
+*.pyc
+.env
+.env.*
+!.env.example
+# Escludi gli output, tranne i grafici PNG
+output/*
+!output/.gitkeep
+!output/grafici/
+output/grafici/*
+!output/grafici/*.png
+.ipynb_checkpoints/
+#
+data/*
+!data/.gitkeep
+!data/nuovi_dipendenti.csv
+!data/nuovi_dipendenti.xlsx
+!data/nuovi_dipendenti.json

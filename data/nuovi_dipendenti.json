@@ -1,0 +1,402 @@
+[
+  {
+    "nome": "Alessandro",
+    "cognome": "Colombo",
+    "email": "alessandro.colombo@example.com",
+    "data_di_assunzione": "17.04.2018",
+    "stipendio": "3300",
+    "reparto": "Legale"
+  },
+  {
+    "nome": "Alessandro",
+    "cognome": "Marchetti",
+    "email": "alessandro.marchetti@example.com",
+    "data_di_assunzione": "21/12/2018",
+    "stipendio": "€ 3.600,00",
+    "reparto": "VENDITA"
+  },
+  {
+    "nome": "Matteo",
+    "cognome": "Esposito",
+    "email": "matteo.esposito@example.com",
+    "data_di_assunzione": "2015-09-02",
+    "stipendio": "€ 1.600,00",
+    "reparto": "marketing"
+  },
+  {
+    "nome": "Edoardo",
+    "cognome": "Serra",
+    "email": "edoardo.serra@example.com",
+    "data_di_assunzione": "15/05/2017",
+    "stipendio": "€ 2.150,00",
+    "reparto": "Informatica"
+  },
+  {
+    "nome": "Carlo",
+    "cognome": "Testa",
+    "email": "carlo.testa@example.com",
+    "data_di_assunzione": "2023-02-02",
+    "stipendio": "3450 €",
+    "reparto": " marketing "
+  },
+  {
+    "nome": "Viola",
+    "cognome": "Amato",
+    "email": "viola.amato@example.com",
+    "data_di_assunzione": "06.04.2016",
+    "stipendio": "2700",
+    "reparto": "Legale"
+  },
+  {
+    "nome": "Valentina",
+    "cognome": "Villa",
+    "email": "valentina.villa@example.com",
+    "data_di_assunzione": "02/07/2018",
+    "stipendio": "€ 1.900,00",
+    "reparto": "VENDITA"
+  },
+  {
+    "nome": "Pietro",
+    "cognome": "Amato",
+    "email": "pietro.amato@example.com",
+    "data_di_assunzione": "2021-05-26",
+    "stipendio": "3900 €",
+    "reparto": "RISORSE   UMANE"
+  },
+  {
+    "nome": "Stefano",
+    "cognome": "Neri",
+    "email": "stefano.neri@example.com",
+    "data_di_assunzione": "24.12.2021",
+    "stipendio": "3900",
+    "reparto": "Informatica"
+  },
+  {
+    "nome": "Viola",
+    "cognome": "Villa",
+    "email": "viola.villa@example.com",
+    "data_di_assunzione": "10/04/2017",
+    "stipendio": "€ 2.050,00",
+    "reparto": " marketing "
+  },
+  {
+    "nome": "Beatrice",
+    "cognome": "Ferri",
+    "email": "beatrice.ferri@example.com",
+    "data_di_assunzione": "2023-01-24",
+    "stipendio": "2400 €",
+    "reparto": "Legale"
+  },
+  {
+    "nome": "Beatrice",
+    "cognome": "Bernardi",
+    "email": "beatrice.bernardi@example.com",
+    "data_di_assunzione": "17.08.2024",
+    "stipendio": "4300",
+    "reparto": "VENDITA"
+  },
+  {
+    "nome": "Tommaso",
+    "cognome": "Fabbri",
+    "email": "tommaso.fabbri@example.com",
+    "data_di_assunzione": "03/09/2015",
+    "stipendio": "€ 4.100,00",
+    "reparto": "RISORSE   UMANE"
+  },
+  {
+    "nome": "Federica",
+    "cognome": "Colombo",
+    "email": "federica.colombo@example.com",
+    "data_di_assunzione": "2024-02-22",
+    "stipendio": "4150 €",
+    "reparto": "Informatica"
+  },
+  {
+    "nome": "Ilaria",
+    "cognome": "Rinaldi",
+    "email": "ilaria.rinaldi@example.com",
+    "data_di_assunzione": "08.10.2016",
+    "stipendio": null,
+    "reparto": " marketing "
+  },
+  {
+    "nome": "Silvia",
+    "cognome": "Bernardi",
+    "email": "silvia.bernardi@example.com",
+    "data_di_assunzione": "14/02/2024",
+    "stipendio": "€ 3.500,00",
+    "reparto": "Legale"
+  },
+  {
+    "nome": "Giorgio",
+    "cognome": "Ferri",
+    "email": "giorgio.ferri@example.com",
+    "data_di_assunzione": "2023-06-09",
+    "stipendio": "2050 €",
+    "reparto": "VENDITA"
+  },
+  {
+    "nome": "Nicola",
+    "cognome": "Lombardi",
+    "email": "nicola.lombardi@example.com",
+    "data_di_assunzione": "05.07.2019",
+    "stipendio": "3500",
+    "reparto": "RISORSE   UMANE"
+  },
+  {
+    "nome": "Martina",
+    "cognome": "Testa",
+    "email": "martina.testa@example.com",
+    "data_di_assunzione": null,
+    "stipendio": "€ 2.850,00",
+    "reparto": "Informatica"
+  },
+  {
+    "nome": "Silvia",
+    "cognome": "Ferri",
+    "email": "silvia.ferri@example.com",
+    "data_di_assunzione": "2016-02-18",
+    "stipendio": "2050 €",
+    "reparto": " marketing "
+  },
+  {
+    "nome": "Tommaso",
+    "cognome": "Morelli",
+    "email": "tommaso.morelli@example.com",
+    "data_di_assunzione": "03.06.2017",
+    "stipendio": "4200",
+    "reparto": "Legale"
+  },
+  {
+    "nome": "Ilaria",
+    "cognome": "Pellegrini",
+    "email": "ilaria.pellegrini@example.com",
+    "data_di_assunzione": "15/03/2019",
+    "stipendio": "€ 4.050,00",
+    "reparto": "VENDITA"
+  },
+  {
+    "nome": "Viola",
+    "cognome": "Neri",
+    "email": "viola.neri@example.com",
+    "data_di_assunzione": "2024-11-17",
+    "stipendio": "1400 €",
+    "reparto": "RISORSE   UMANE"
+  },
+  {
+    "nome": "Leonardo",
+    "cognome": "De Santis",
+    "email": "leonardo.desantis@example.com",
+    "data_di_assunzione": "18.12.2016",
+    "stipendio": "1850",
+    "reparto": "Informatica"
+  },
+  {
+    "nome": "Leonardo",
+    "cognome": "Neri",
+    "email": "leonardo.neri@example.com",
+    "data_di_assunzione": "23/04/2024",
+    "stipendio": "€ 2.450,00",
+    "reparto": " marketing "
+  },
+  {
+    "nome": "Gabriele",
+    "cognome": "Morelli",
+    "email": "gabriele.morelli@example.com",
+    "data_di_assunzione": "2023-08-09",
+    "stipendio": "4250 €",
+    "reparto": "Legale"
+  },
+  {
+    "nome": "Beatrice",
+    "cognome": "Colombo",
+    "email": "beatrice.colombo@example.com",
+    "data_di_assunzione": "27.07.2025",
+    "stipendio": "2250",
+    "reparto": "VENDITA"
+  },
+  {
+    "nome": "Beatrice",
+    "cognome": "Amato",
+    "email": "beatrice.amato@example.com",
+    "data_di_assunzione": "21/03/2020",
+    "stipendio": "€ 4.500,00",
+    "reparto": "Markting"
+  },
+  {
+    "nome": "Leonardo",
+    "cognome": "Fabbri",
+    "email": "leonardo.fabbri@example.com",
+    "data_di_assunzione": "2022-09-23",
+    "stipendio": "2750 €",
+    "reparto": "Informatica"
+  },
+  {
+    "nome": "Daniela",
+    "cognome": "Colombo",
+    "email": "daniela.colombo@example.com",
+    "data_di_assunzione": "02.09.2017",
+    "stipendio": "4050",
+    "reparto": " marketing "
+  },
+  {
+    "nome": "Olivia",
+    "cognome": "Ferri",
+    "email": "olivia.ferri@example.com",
+    "data_di_assunzione": "14/03/2023",
+    "stipendio": "€ 1.800,00",
+    "reparto": "Legale"
+  },
+  {
+    "nome": "Beatrice",
+    "cognome": "Neri",
+    "email": "beatrice.neri@example.com",
+    "data_di_assunzione": "2020-01-12",
+    "stipendio": "2050 €",
+    "reparto": "VENDITA"
+  },
+  {
+    "nome": "Ilaria",
+    "cognome": "De Santis",
+    "email": "ilaria.desantis@example.com",
+    "data_di_assunzione": "28.09.2020",
+    "stipendio": null,
+    "reparto": "RISORSE   UMANE"
+  },
+  {
+    "nome": "Silvia",
+    "cognome": "Esposito",
+    "email": "silvia.esposito@example.com",
+    "data_di_assunzione": "26/03/2018",
+    "stipendio": "€ 3.950,00",
+    "reparto": "Informatica"
+  },
+  {
+    "nome": "Federica",
+    "cognome": "Serra",
+    "email": "federica.serra@example.com",
+    "data_di_assunzione": "2015-03-24",
+    "stipendio": "4350 €",
+    "reparto": " marketing "
+  },
+  {
+    "nome": "Nicola",
+    "cognome": "Serra",
+    "email": "nicola.serra@example.com",
+    "data_di_assunzione": "26.12.2025",
+    "stipendio": "2150",
+    "reparto": "Legale"
+  },
+  {
+    "nome": "Daniela",
+    "cognome": "Rinaldi",
+    "email": "daniela.rinaldi@example.com",
+    "data_di_assunzione": "08/08/2015",
+    "stipendio": "€ 2.000,00",
+    "reparto": "VENDITA"
+  },
+  {
+    "nome": "Stefano",
+    "cognome": "Pellegrini",
+    "email": "stefano.pellegrini@example.com",
+    "data_di_assunzione": "2019-04-08",
+    "stipendio": "1450 €",
+    "reparto": "RISORSE   UMANE"
+  },
+  {
+    "nome": "Gabriele",
+    "cognome": "Rinaldi",
+    "email": "gabriele.rinaldi@example.com",
+    "data_di_assunzione": "28.05.2020",
+    "stipendio": "1600",
+    "reparto": "Informatica"
+  },
+  {
+    "nome": "Leonardo",
+    "cognome": "Pellegrini",
+    "email": "leonardo.pellegrini@example.com",
+    "data_di_assunzione": "13/09/2025",
+    "stipendio": "€ 3.550,00",
+    "reparto": " marketing "
+  },
+  {
+    "nome": "Viola",
+    "cognome": "Orlando",
+    "email": "viola.orlando@example.com",
+    "data_di_assunzione": "2015-02-09",
+    "stipendio": "1950 €",
+    "reparto": "Legale"
+  },
+  {
+    "nome": "Giorgio",
+    "cognome": "Morelli",
+    "email": "giorgio.morelli@example.com",
+    "data_di_assunzione": "20.02.2015",
+    "stipendio": "2750",
+    "reparto": "VENDITA"
+  },
+  {
+    "nome": "Olivia",
+    "cognome": "Orlando",
+    "email": "olivia.orlando@example.com",
+    "data_di_assunzione": "17/10/2021",
+    "stipendio": "€ 1.750,00",
+    "reparto": "RISORSE   UMANE"
+  },
+  {
+    "nome": "Pietro",
+    "cognome": "Ferri",
+    "email": "pietro.ferri@example.com",
+    "data_di_assunzione": "2018-05-02",
+    "stipendio": "3650 €",
+    "reparto": "Informatica"
+  },
+  {
+    "nome": "Rebecca",
+    "cognome": "Amato",
+    "email": "rebecca.amato@example.com",
+    "data_di_assunzione": "22.09.2023",
+    "stipendio": "3700",
+    "reparto": " marketing "
+  },
+  {
+    "nome": "Gabriele",
+    "cognome": "Pellegrini",
+    "email": "gabriele.pellegrini@example.com",
+    "data_di_assunzione": "22/02/2021",
+    "stipendio": "€ 4.300,00",
+    "reparto": "Legale"
+  },
+  {
+    "nome": "Nicola",
+    "cognome": "Gatti",
+    "email": "nicola.gatti@example.com",
+    "data_di_assunzione": "2020-11-28",
+    "stipendio": "1750 €",
+    "reparto": "VENDITA"
+  },
+  {
+    "nome": "Martina",
+    "cognome": "Vitale",
+    "email": "martina.vitale@example.com",
+    "data_di_assunzione": "14.11.2019",
+    "stipendio": "2400",
+    "reparto": "RISORSE   UMANE"
+  },
+  {
+    "nome": "Pietro",
+    "cognome": "Neri",
+    "email": "pietro.neri@example.com",
+    "data_di_assunzione": "07/03/2023",
+    "stipendio": "€ 2.700,00",
+    "reparto": "Informatica"
+  },
+  {
+    "nome": "Pietro",
+    "cognome": "Fabbri",
+    "email": "pietro.fabbri@example.com",
+    "data_di_assunzione": "2024-10-10",
+    "stipendio": "2650 €",
+    "reparto": " marketing "
+  }
+]

@@ -1,0 +1,2 @@
+path_csv;path_excel;path_json;path_scarti;path_puliti;path_grafici;path_report
+data/nuovi_dipendenti.csv;data/nuovi_dipendenti.xlsx;data/nuovi_dipendenti.json;output/scarti;output/puliti;output/grafici;output/report

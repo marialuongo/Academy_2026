@@ -1,0 +1,51 @@
+﻿nome;cognome;email;data_di_assunzione;stipendio;reparto
+Anna;Costa;anna.costa@example.com;22.12.2015;€3650;RISORSE   UMANE
+Marco;Gallo;marco.gallo.2@example.com;2017-03-03;2450 €; marketing 
+Andrea;Romano;andrea.romano@example.com;06.08.2015;3100 €;Risorse umane
+Fabio;Conti;fabio.conti@example.com;17/06/2019;€ 3.600,00;informatica
+Giulia;Ferraro;giulia.ferraro@example.com;02-11-2018;€ 3.050,00;legale
+Paolo;Moretti;paolo.moretti@example.com;18/06/2024;1450 €;Informatica
+Matteo;Esposito;matteo.esposito@example.com;2015-09-02;€ 1.600,00;marketing
+Antonio;Rizzo;antonio.rizzo@example.com;20.07.2022;1650,00 €;Risorse umane
+Elena;Conti;elena.conti@example.com;28-06-2023;1600,00 €;legale
+Alice;Mancini;alice.mancini@example.com;2024-06-24;€2400;marketing
+Luca;Rossi;luca.rossi@example.com;01/07/2017;€1400;Informatica
+Marco;Bruno;marco.bruno@example.com;2021-03-03;2100 €;marketing
+Simone;Marino;simone.marino@example.com;31/07/2018;3550,00 €;Informatica
+Fabio;DeLuca;fabio.deluca@example.com;;€ 3.600,00;Informatica
+Fabio;DeLuca;fabio.deluca.15@example.com;;€ 3.600,00;Informatica
+Sara;Esposito;sara.esposito@example.com;2020/12/06;3900,00 €;vendita
+Laura;Barbieri;laura.barbieri@example.com;;2050,00 €;marketing
+Marta;Ricci;marta.ricci@example.com;27-01-2025;€3200;legale
+Davide;Mancini;davide.mancini@example.com;2021/06/28;1600 €;vendita
+Francesca;Greco;francesca.greco@example.com;2019/10/30;€ 3.750,00;vendita
+Marta;Marino;marta.marino@example.com;10-02-2020;€3800;legale
+Giulia;Moretti;giulia.moretti@example.com;18-09-2022;€ 3.250,00;legale
+Roberto;Rossi;roberto.rossi@example.com;08-03-2023;1850 €;legale
+Elena;Costa;elena.costa@example.com;27-11-2019;2050,00 €;legale
+Matteo;Romano;matteo.romano@example.com;2017-10-19;€ 4.300,00;marketing
+Chiara;Ferraro;chiara.ferraro.26@example.com;2026/05/02;€3250;vendita
+Alice;Rizzo;alice.rizzo@example.com;2021-03-27;€2800;marketing
+Marco;Costa;marco.costa@example.com;2016-08-07;3250 €;marketing
+Sofia;Caruso;sofia.caruso@example.com;22.03.2020;€ 4.100,00;  MARKETING  
+Andrea;Ricci;andrea.ricci@example.com;10.02.2023;3150 €;Risorse umane
+Chiara;Barbieri;chiara.barbieri@example.com;2021/07/29;€4000;vendita
+Francesca;Bruno;francesca.bruno@example.com;2023/04/21;€ 2.450,00;vendita
+Laura;Fontana;laura.fontana@example.com;2016-07-23;1450,00 €;marketing
+Chiara;Ferraro;chiara.ferraro.34@example.com;2026/05/02;€3250;vendita
+Antonio;Lombardi;antonio.lombardi@example.com;13.09.2019;3450,00 €;Risorse umane
+Davide;DeLuca;davide.deluca@example.com;2021/03/28;3900 €;vendita
+Anna;Gallo;anna.gallo@example.com;13.12.2016;€3200;Risorse umane
+Sara;Romano;sara.romano@example.com;2020/06/28;1850,00 €;vendita
+Paolo;Ferraro;paolo.ferraro@example.com;21/04/2025;;Informatica
+Antonio;Rizzo;antonio.rizzo.40@example.com;20.07.2022;1650,00 €;Risorse umane
+Giulia;Lombardi;giulia.lombardi@example.com;03-01-2020;€ 1.750,00;legale
+Marco;Bruno;marco.bruno.42@example.com;2021-03-03;2100 €;marketing
+Sara;Bianchi;sara.bianchi@example.com;2017/04/19;3500,00 €;vendita
+Luca;Bianchi;luca.bianchi@example.com;29/01/2017;€2550;Informatica
+Sara;Romano;sara.romano.45@example.com;2020/06/28;1850,00 €;vendita
+Sofia;Fontana;sofia.fontana@example.com;23.02.2015;;Risorse umane
+Simone;Greco;simone.greco@example.com;07/04/2017;2550,00 €;Informatica
+Anna;Conti;anna.conti@example.com;14.05.2025;€2550;Risorse umane
+Luca;Esposito;luca.esposito@example.com;27/12/2020;€3550;Informatica
+Roberto;Caruso;roberto.caruso@example.com;26-03-2021;1800 €;Informattica

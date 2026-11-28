@@ -1,0 +1,8 @@
+pandas>=2.2
+psycopg2-binary
+SQLAlchemy>=2
+openpyxl
+matplotlib
+seaborn
+numpy
+python-dotenv
