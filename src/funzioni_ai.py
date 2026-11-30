@@ -88,7 +88,7 @@ def controlla_query(query):
     except sqlglot.errors.ParseError:
         return False
 
-    # Deve essere presente una sola istruzione SQL
+    # Una sola istruzione SQL
     if len(istruzioni) != 1:
         return False
 
@@ -154,10 +154,10 @@ def esegui_query(query):
                 for colonna in cursore.description
             ]
 
-            # Recupero di massimo 100 risultati
+  
             righe = cursore.fetchmany(100)
 
-            # Conversione dei risultati in DataFrame
+
             return pd.DataFrame(righe, columns=colonne)
 
     finally:
@@ -184,15 +184,15 @@ def assistente_ai():
 
         try:
 
-            # Generazione della query SQL
+            # Generazione query SQL
             query = genera_query(client, domanda)
 
-            # Controllo della query
+            # Controllo query
             if not controlla_query(query):
                 print('Query non valida o non consentita.')
                 continue
 
-            # Visualizzazione del codice SQL generato
+     
             print('\n----- QUERY GENERATA -----')
             print(query)
 

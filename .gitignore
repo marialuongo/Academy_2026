@@ -5,13 +5,16 @@ __pycache__/
 .env
 .env.*
 !.env.example
-# Escludi gli output, tranne i grafici PNG
+# Escludi gli output generati
 output/*
 !output/.gitkeep
+# Includi i grafici
 !output/grafici/
 output/grafici/*
 !output/grafici/*.png
-.ipynb_checkpoints/
+# Includi i risultati del Machine Learning
+!output/ml/
+!output/ml/**
 #
 data/*
 !data/.gitkeep

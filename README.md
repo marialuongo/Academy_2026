@@ -1,6 +1,6 @@
-# Gestionale Dipendenti  — Giorno 10
+# Gestionale Dipendenti
 
-## Avvio (Visual Studio Code)
+## Avvio 
 
 ```powershell
 python -m venv .venv

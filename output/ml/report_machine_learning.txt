@@ -1,0 +1,9 @@
+REPORT MACHINE LEARNING
+========================================
+
+            Modello  Accuracy  Precision  Recall  F1-Score
+      Random Forest    0.5667     0.5714  0.5333    0.5517
+      Decision Tree    0.5333     0.5333  0.5333    0.5333
+Logistic Regression    0.4667     0.4615  0.4000    0.4286
+
+Modello con accuracy più alta sul test: Random Forest
