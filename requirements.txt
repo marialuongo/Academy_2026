@@ -6,3 +6,6 @@ matplotlib
 seaborn
 numpy
 python-dotenv
+scikit-learn
+openai
+sqlglot

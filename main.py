@@ -8,7 +8,8 @@ from src.funzioni_etl import (seleziona_fonti, estrai_dati, trasforma_dati,
 from src.funzioni_visualizzazione import genera_grafici
 from src.funzioni_analisi import menu_analisi
 from sqlalchemy.exc import SQLAlchemyError
-
+from src.funzioni_ai import assistente_ai
+from src.gestionale import esporta_dipendenti
 
 def esegui_etl(config, engine):
 
@@ -69,11 +70,11 @@ def menu():
     try:
         while True:
             print('\n===== GESTIONALE DIPENDENTI =====')
-            print('1. Inserisci un nuovo dipendente\n2. Cerca un dipendente per cognome\n3. ETL e Data Visualization\n4. Statistiche\n0. Esci')
+            print('1. Inserisci un nuovo dipendente\n2. Cerca un dipendente per cognome\n3. ETL e Data Visualization\n4. Statistiche\n5. Assistente AI\n6. Esporta dipendenti in CSV\n0. Esci')
             scelta = input('Scelta: ').strip()
             if scelta == '0':
                 break
-            if scelta not in ('1','2','3','4'):
+            if scelta not in ('1','2','3','4','5','6'):
                 print('Scelta non valida.')
                 continue
             try:
@@ -85,8 +86,12 @@ def menu():
                     cerca_dipendente(engine)
                 elif scelta == '3':
                     menu_etl(config, engine)
-                else:
+                elif scelta == '4':
                     menu_analisi(engine)
+                elif scelta == '5':
+                    assistente_ai()
+                elif scelta == '6':
+                    esporta_dipendenti(engine, config)
             except (SQLAlchemyError, ValueError, OSError, ImportError) as errore:
                 print('Operazione interrotta:', errore)
     finally:

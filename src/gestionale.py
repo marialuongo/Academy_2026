@@ -1,4 +1,5 @@
 from sqlalchemy import text
+import pandas as pd
 from .funzioni_validazione import (
     pulisci_testo,
     valida_nome,
@@ -168,3 +169,39 @@ def cerca_dipendente(engine):
         print('Nessun dipendente trovato.')
     for riga in righe:
         print(' | '.join(str(v) if v is not None else 'Non indicato' for v in riga))
+
+def esporta_dipendenti(engine, config):
+
+    # Estrazione dei dipendenti dal database
+    query = """
+        SELECT d.id, d.nome, d.cognome, d.email,
+               d.data_di_assunzione, d.stipendio, p.reparto
+        FROM dipendente d
+        LEFT JOIN dipartimento p
+            ON d.id_dipartimento = p.id_dipartimento
+        ORDER BY d.id
+    """
+
+    with engine.connect() as connessione:
+        df = pd.read_sql(text(query), connessione)
+
+    if df.empty:
+        print('Nessun dipendente da esportare.')
+        return
+
+    # Creazione della cartella di destinazione
+    cartella = config['path_export']
+    cartella.mkdir(parents=True, exist_ok=True)
+
+    percorso = cartella / 'dipendenti.csv'
+
+    # Esportazione dei dati in formato CSV
+    df.to_csv(
+        percorso,
+        sep=';',
+        index=False,
+        encoding='utf-8-sig'
+    )
+
+    print('Dipendenti esportati:', len(df))
+    print('File salvato:', percorso)
