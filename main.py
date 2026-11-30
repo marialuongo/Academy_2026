@@ -5,6 +5,7 @@ from src.gestionale import aggiungi_dipendente, cerca_dipendente
 from src.funzioni_etl import (seleziona_fonti, estrai_dati, trasforma_dati,
     controlla_dati_database, salva_scarti, salva_dati_puliti, mostra_report,
     carica_dati, conferma)
+#from src.funzioni_etl import completa_stipendi_null_media
 from src.funzioni_visualizzazione import genera_grafici
 from src.funzioni_analisi import menu_analisi
 from sqlalchemy.exc import SQLAlchemyError
@@ -23,6 +24,7 @@ def esegui_etl(config, engine):
     dati = estrai_dati(fonti)
     puliti, scarti = trasforma_dati(dati)
     validi, scarti = controlla_dati_database(puliti, scarti, engine)
+    #validi = completa_stipendi_null_media(validi, engine) 
 
     salva_scarti(dati, scarti, config, sessione)
     salva_dati_puliti(validi, config, sessione)
@@ -70,7 +72,7 @@ def menu():
     try:
         while True:
             print('\n===== GESTIONALE DIPENDENTI =====')
-            print('1. Inserisci un nuovo dipendente\n2. Cerca un dipendente per cognome\n3. ETL e Data Visualization\n4. Statistiche\n5. Assistente AI\n6. Esporta dipendenti in CSV\n0. Esci')
+            print('1. Inserisci un nuovo dipendente\n2. Cerca un dipendente per cognome\n3. ETL e Data Visualization\n4. EDA\n5. Assistente AI\n6. Esporta dipendenti in CSV\n0. Esci')
             scelta = input('Scelta: ').strip()
             if scelta == '0':
                 break

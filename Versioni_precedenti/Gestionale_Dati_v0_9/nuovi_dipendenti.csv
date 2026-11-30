@@ -1,0 +1,15 @@
+nome,cognome,email,reparto,data_di_assunzione,stipendio
+  mARCO ,ROSSI,marco.rossi@example.com, informatica ,12/03/2023,€ 1800
+laura,BIANCHI,LAURA.BIANCHI@example.com,MARKETING,2022-06-15,2100
+  mARCO ,ROSSI,marco.rossi@example.com, informatica ,12/03/2023,€ 1800
+anna,verdi,anna.verdi@example.com,Legale,10-05-2024,
+,neri,neri@example.com,Vendita,2023-01-10,1700
+paolo,gallo,paolo.gallo@example.com, Marketing ,15/07/2022,"€ 1.950,50"
+luca,costa,luca.costa@example.com,Risorse Umane,2024-02-12,errore
+sara,DE LUCA,sara.deluca@example.com,RISORSE UMANE,,1900
+elena,bruni,,Legale,2024-03-05,2000
+matteo,riva,matteo.riva@example.com,Informatica,31/02/2024,1700
+nina,greco,nina.greco@example.com,Vendita,2024/03/12,-500
+carlo,moretti,carlo.moretti@example.com,Reparto inesistente,2024-05-12,1800
+giulia,conti,giulia.conti@example.com,Legale,2023/10/15,€ 2200.50
+LAURA,bianchi,laura.bianchi@example.com,marketing,15/06/2022,2100

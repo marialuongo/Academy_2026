@@ -39,7 +39,7 @@ def statistiche_stipendi(df):
         print('Nessuno stipendio disponibile.')
         return
 
-    print('\n----- STATISTICHE STIPENDI -----')
+    print('\n----- ANALISI ESPLORATIVA -----')
     print('Numero dipendenti:', len(df))
     print('Stipendi disponibili:', len(stipendi))
     print('Stipendio medio:', round(np.mean(stipendi), 2))
@@ -164,7 +164,7 @@ def menu_analisi(engine):
 
     while True:
 
-        print('\n===== STATISTICHE =====')
+        print('\n===== EDA =====')
         print('1. Analisi generali')
         print('2. Analisi per reparto')
         print('0. Indietro')

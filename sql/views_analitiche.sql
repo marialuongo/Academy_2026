@@ -42,7 +42,6 @@ SELECT
         WHEN d.stipendio < m.media_reparto THEN 'Al di sotto della media'
         WHEN d.stipendio = m.media_reparto THEN 'Nella media'
         WHEN d.stipendio > m.media_reparto THEN 'Sopra la media'
-        ELSE 'Non classificabile'
     END AS fascia_stipendio,
     COUNT(*) AS numero_dipendenti
 FROM dipendente d

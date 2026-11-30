@@ -41,6 +41,44 @@ def estrai_dati(fonti):
         print(f'[EXTRACT] {percorso.name}: {len(df)} righe')
     return pd.concat(raccolta, ignore_index=True)
 
+'''
+SE VOGLIO SOSTITUIRE CON LA MEDIA DEL REPARTO LO STIPENDIO NULL
+def completa_stipendi_null_media(df, engine):
+
+    df = df.copy()
+
+    # Calcolo dello stipendio medio per reparto dal database
+    query = """
+        SELECT id_dipartimento,
+               ROUND(AVG(stipendio), 2) AS stipendio_medio
+        FROM dipendente
+        WHERE stipendio IS NOT NULL
+        GROUP BY id_dipartimento
+    """
+
+    with engine.connect() as connessione:
+        medie = pd.read_sql(text(query), connessione)
+
+    # Associazione della media al rispettivo dipartimento
+    medie_reparti = medie.set_index(
+        'id_dipartimento'
+    )['stipendio_medio']
+
+    prima = df['stipendio'].isna().sum()
+
+    # Sostituzione degli stipendi mancanti
+    df['stipendio'] = df['stipendio'].fillna(
+        df['id_dipartimento'].map(medie_reparti)
+    )
+
+    dopo = df['stipendio'].isna().sum()
+
+    print('Stipendi mancanti iniziali:', prima)
+    print('Stipendi completati:', prima - dopo)
+    print('Stipendi ancora mancanti:', dopo)
+
+    return df
+'''
 def trasforma_dati(df):
     validi, scarti = [], {}
     for indice, riga in df.iterrows():
