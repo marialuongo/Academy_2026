@@ -155,7 +155,7 @@ Il programma mette a disposizione un menu interattivo:
 1. Inserisci uno o più dipendenti
 2. Cerca dipendente per cognome
 3. ETL e Data Visualization
-4. Statistiche
+4. EDA
 5. Assistente AI
 6. Esporta dipendenti in CSV
 0. Esci
