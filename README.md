@@ -4,9 +4,15 @@
 
 Il progetto consiste nello sviluppo di un sistema gestionale per l'amministrazione e l'analisi dei dati dei dipendenti, realizzato nell'ambito dell'Academy Data & AI.
 
-L'applicazione integra funzionalità di gestione dei dati, database relazionali, Data Engineering, Data Analysis, Data Visualization, Machine Learning e AI Generativa.
+L'applicazione integra funzionalità di gestione dei dati, database relazionali, Data Engineering, Data Analysis, Data Visualization e AI Generativa, accessibili attraverso un menu interattivo.
 
 L'obiettivo è realizzare un flusso integrato che permetta di acquisire, validare, archiviare, analizzare e interrogare i dati aziendali, utilizzando PostgreSQL come fonte centralizzata delle informazioni.
+
+A completamento del gestionale, il progetto comprende notebook Jupyter dedicati alla pipeline ETL, all'analisi esplorativa dei dati (EDA) e al Machine Learning. Quest'ultimo prevede l'addestramento, la valutazione e il confronto di tre modelli di classificazione, utilizzando i dati presenti nel database PostgreSQL.
+
+Il progetto adotta una struttura modulare, favorendo la separazione delle responsabilità, il riutilizzo delle funzioni, la manutenibilità del codice e l'integrazione di nuove funzionalità.
+
+Il repository raccoglie inoltre le versioni iniziali del gestionale e attività di approfondimento dedicate al Deep Learning, indipendenti dall'applicazione principale.
 
 ## 2. Tecnologie utilizzate
 
