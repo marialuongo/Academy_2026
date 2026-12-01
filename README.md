@@ -121,11 +121,13 @@ I notebook sono disponibili nella cartella `notebooks/`.
 - `sql/`: script per la creazione delle tabelle, delle VIEW analitiche, delle query di controllo e dei permessi di sola lettura per l'assistente AI.
 - `data/`: fonti di dati eterogenee nei formati CSV, Excel e JSON.
 - `output/`: grafici, report ETL, report ML, dati puliti, scarti ed esportazioni CSV.
-- `notebooks/`: notebook Jupyter dedicati alla pipeline ETL, all'analisi esplorativa e al Machine Learning.
 - `.env.example`: modello per la configurazione delle variabili d'ambiente.
 - `.gitignore`: regole di esclusione dei file dal versionamento.
 - `requirements.txt`: dipendenze Python necessarie all'esecuzione del progetto.
 - `README.md`: documentazione del progetto.
+- `notebooks/`: notebook Jupyter dedicati alla pipeline ETL, all'analisi esplorativa e al Machine Learning.
+- `approfondimenti/`: notebook Jupyter dedicati al Deep Learning indipendenti dal gestionale.
+- `versioni_precedenti/`: versioni precedenti del gestionale. 
 
 ## 5. Database relazionale
 
@@ -401,7 +403,7 @@ Possibili evoluzioni del progetto:
 
 ## 16. Approfondimenti e attività aggiuntive
 
-La cartella 'approfondimenti/' contiene attività formative complementari al project work principale, dedicate al Deep Learning e alla classificazione mediante reti neurali.
+La cartella `approfondimenti/` contiene attività formative complementari al project work principale, dedicate al Deep Learning e alla classificazione mediante reti neurali.
 
 In particolare, sono presenti due notebook Jupyter:
 
@@ -413,7 +415,7 @@ Entrambe le attività comprendono la preparazione dei dati, la definizione dell'
 
 Per l'esecuzione di questi notebook sono necessarie ulteriori librerie Python: TensorFlow, Keras e scikit-image, oltre alle librerie già utilizzate nel project work principale.
 
-Le attività contenute nella cartella 'approfondimenti/' sono indipendenti dal Gestionale Dipendenti e non sono necessarie per la sua esecuzione. Analogamente, i notebook presenti nella cartella notebooks/, pur essendo parte integrante del project work, possono essere eseguiti separatamente dall'applicazione principale.
+Le attività contenute nella cartella `approfondimenti/` sono indipendenti dal Gestionale Dipendenti e non sono necessarie per la sua esecuzione. Analogamente, i notebook presenti nella cartella notebooks/, pur essendo parte integrante del project work, possono essere eseguiti separatamente dall'applicazione principale.
 
 ## 17. Conclusioni
 
