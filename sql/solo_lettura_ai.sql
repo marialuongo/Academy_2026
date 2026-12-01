@@ -1,7 +1,7 @@
 #Creazione solo lettura per utente AI
 
 CREATE ROLE assistente_ai LOGIN
-PASSWORD 'Billy';
+PASSWORD ' ';
 
 GRANT CONNECT ON DATABASE "Dati"
 TO assistente_ai;
