@@ -405,7 +405,7 @@ La cartella `approfondimenti/` contiene attività formative complementari al pro
 
 Tra queste è presente un'applicazione di una rete neurale convoluzionale(CNN), dedicato alla classificazione multiclasse delle immagini del dataset Fashion-MNIST.
 
-L'attività comprende la preparazione dei dati, la definizione dell'architettura della rete neurale, l'addestramento, la Cross-Validation a cinque fold e la valutazione delle prestazioni mediante Accuracy, Precision, Recall, F1-score e Confusion Matrix. Ulteriori librerie da scaricare per far girare il codice sarebbero tensorflow e keras.
+L'attività comprende la preparazione dei dati, la definizione dell'architettura della rete neurale, l'addestramento, la Cross-Validation a cinque fold e la valutazione delle prestazioni mediante Accuracy, Precision, Recall, F1-score e Confusion Matrix. Ulteriori librerie da scaricare per far girare il codice sarebbero scikit-image, tensorflow e keras.
 
 Queste attività sono indipendenti dal Gestionale Dipendenti e non sono necessarie per la sua esecuzione, così come la cartella `notebooks/`.
 
