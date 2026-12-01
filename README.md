@@ -401,13 +401,19 @@ Possibili evoluzioni del progetto:
 
 ## 16. Approfondimenti e attività aggiuntive
 
-La cartella `approfondimenti/` contiene attività formative complementari al project work principale.
+La cartella 'approfondimenti/' contiene attività formative complementari al project work principale, dedicate al Deep Learning e alla classificazione mediante reti neurali.
 
-Tra queste è presente un'applicazione di una rete neurale convoluzionale(CNN), dedicato alla classificazione multiclasse delle immagini del dataset Fashion-MNIST.
+In particolare, sono presenti due notebook Jupyter:
 
-L'attività comprende la preparazione dei dati, la definizione dell'architettura della rete neurale, l'addestramento, la Cross-Validation a cinque fold e la valutazione delle prestazioni mediante Accuracy, Precision, Recall, F1-score e Confusion Matrix. Ulteriori librerie da scaricare per far girare il codice sarebbero scikit-image, tensorflow e keras.
+- Convolutional Neural Network (CNN): classificazione multiclasse delle immagini del dataset Fashion-MNIST mediante una rete neurale convoluzionale.
 
-Queste attività sono indipendenti dal Gestionale Dipendenti e non sono necessarie per la sua esecuzione, così come la cartella `notebooks/`.
+- Artificial Neural Network (ANN): classificazione multiclasse delle specie di fiori del dataset Iris mediante una rete neurale artificiale completamente connessa, con funzione di attivazione Softmax nello strato di output e Categorical Cross-Entropy come funzione di loss.
+
+Entrambe le attività comprendono la preparazione dei dati, la definizione dell'architettura della rete neurale, l'addestramento, la Cross-Validation a cinque fold e la valutazione delle prestazioni mediante Accuracy, Precision, Recall e F1-score. Sono inoltre presenti matrici di confusione, Classification Report e grafici per l'analisi delle prestazioni dei modelli.
+
+Per l'esecuzione di questi notebook sono necessarie ulteriori librerie Python: TensorFlow, Keras e scikit-image, oltre alle librerie già utilizzate nel project work principale.
+
+Le attività contenute nella cartella 'approfondimenti/' sono indipendenti dal Gestionale Dipendenti e non sono necessarie per la sua esecuzione. Analogamente, i notebook presenti nella cartella notebooks/, pur essendo parte integrante del project work, possono essere eseguiti separatamente dall'applicazione principale.
 
 ## 17. Conclusioni
 
