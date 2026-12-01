@@ -149,7 +149,7 @@ Le VIEW supportano le funzionalità di analisi e visualizzazione senza duplicare
 
 Il programma mette a disposizione un menu interattivo:
 
-```text
+```
 ===== GESTIONALE DIPENDENTI =====
 
 1. Inserisci uno o più dipendenti
@@ -393,7 +393,17 @@ Possibili evoluzioni del progetto:
 - Automazione delle pipeline ETL.
 - Estensione delle funzionalità dell'assistente AI.
 
-## 16. Conclusioni
+## 16. Approfondimenti e attività aggiuntive
+
+La cartella `approfondimenti/` contiene attività formative complementari al project work principale.
+
+Tra queste è presente un'applicazione di una rete neurale convoluzionale(CNN), dedicato alla classificazione multiclasse delle immagini del dataset Fashion-MNIST.
+
+L'attività comprende la preparazione dei dati, la definizione dell'architettura della rete neurale, l'addestramento, la Cross-Validation a cinque fold e la valutazione delle prestazioni mediante Accuracy, Precision, Recall, F1-score e Confusion Matrix. Ulteriori librerie da scaricare per far girare il codice sarebbero tensorflow e keras.
+
+Queste attività sono indipendenti dal Gestionale Dipendenti e non sono necessarie per la sua esecuzione, così come la cartella `notebooks/`.
+
+## 17. Conclusioni
 
 Il progetto rappresenta un esempio di integrazione delle principali competenze acquisite durante l'Academy Data & AI.
 Attraverso un'unica applicazione vengono collegati processi di acquisizione, validazione, archiviazione, trasformazione, analisi, visualizzazione e interrogazione intelligente dei dati.
